@@ -5,6 +5,16 @@ All notable changes to the Laravel Conversations package will be documented in t
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- Stop automatically activating the incomplete experimental GraphQL adapter.
+- Stop creating and rewriting application schemas during service provider boot.
+- Remove Lighthouse from required dependencies and retire invalid schema templates.
+- Preserve REST and web conversation routes and independently implemented application GraphQL APIs.
+- Correct GraphQL documentation; keep the legacy provider class inert for compatibility.
+- Add regression coverage for provider isolation, schema file preservation and REST routing.
+
 ## [3.1.7] - 2024-06-21
 
 ### Fixed

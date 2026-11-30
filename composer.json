@@ -1,8 +1,13 @@
 {
     "name": "dominservice/conversations",
     "type": "library",
-    "description": "Private and group messaging for Laravel with attachments, REST and GraphQL APIs, and real-time broadcasting.",
-    "keywords": ["laravel", "messaging", "chat", "graphql", "broadcasting"],
+    "description": "Private and group messaging for Laravel with attachments, a REST API, and real-time broadcasting.",
+    "keywords": [
+        "laravel",
+        "messaging",
+        "chat",
+        "broadcasting"
+    ],
     "homepage": "https://github.com/dominservice/conversations",
     "license": "MIT",
     "authors": [
@@ -21,8 +26,7 @@
         "php": ">=8.1",
         "laravel/framework": "^9|^10|^11|^12|^13",
         "intervention/image": "^3.0",
-        "astrotomic/laravel-translatable": "^11.0",
-        "nuwave/lighthouse": "^6.0"
+        "astrotomic/laravel-translatable": "^11.0"
     },
     "suggest": {
         "pusher/pusher-php-server": "Required to use the Pusher broadcast driver (^7.0).",

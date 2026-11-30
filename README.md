@@ -1,6 +1,6 @@
 # Laravel Conversations
 
-Laravel Conversations adds private and group messaging to Laravel applications, with attachments, REST and GraphQL APIs, and real-time broadcasting.
+Laravel Conversations adds private and group messaging to Laravel applications, with attachments, a REST API, and real-time broadcasting.
 
 Developed by Mateusz Domin at [Domin Software](https://dominsoftware.it/).
 
@@ -125,7 +125,7 @@ Comprehensive documentation is available to help you get the most out of the pac
 - [Examples & Usage Guide](README-EXAMPLES.md) - Code examples and implementation guides
 - [Integration Guides](README-INTEGRATION.md) - Detailed guides for integrating with Laravel Breeze, Jetstream, Livewire, Inertia.js, Sanctum, and Nova
 - [API Documentation](README-API.md) - Information about the REST API endpoints
-- [GraphQL API Documentation](README-GRAPHQL.md) - Information about the GraphQL API
+- [GraphQL status and migration](README-GRAPHQL.md) - Retirement of the incomplete experimental adapter
 - [Frontend Components](README-COMPONENTS.md) - Ready-to-use Vue and React components
 - [TypeScript Support](README-COMPONENTS.md#typescript-support) - Type definitions for Vue and React components
 - [Broadcasting Documentation](README-BROADCASTING.md) - Information about real-time broadcasting
